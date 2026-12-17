@@ -2,6 +2,8 @@
 
 Portafolio de visualizaciones de datos y mapas, hecho con Vite + React y publicado en GitHub Pages.
 
+https://alonsocortes.github.io/COSA/
+
 ## Desarrollo
 
 ```bash
