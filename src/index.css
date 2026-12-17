@@ -134,13 +134,14 @@ main {
 
 .miniatura {
   aspect-ratio: 16 / 10;
+  overflow: hidden;
   background: var(--borde);
   display: grid;
   place-items: center;
   color: var(--suave);
   text-transform: capitalize;
 }
-.miniatura img { width: 100%; height: 100%; object-fit: cover; }
+.miniatura img { display: block; width: 100%; height: 100%; object-fit: cover; }
 
 .cuerpo { padding: 1rem 1.25rem 1.25rem; }
 .cuerpo h3 { margin: 0.25rem 0 0.5rem; font-size: 1.15rem; }
