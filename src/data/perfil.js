@@ -6,11 +6,11 @@ export const perfil = {
   foto: '',
 
   // Cada elemento es un párrafo.
-  // semblanza: [
-  //   'Especialista geoespacial con más de 10 años de experiencia transformando datos territoriales en insumos para la toma de decisiones, en proyectos de escala municipal, metropolitana, estatal y regional.',
-  //   'Integro la ciencia de datos —Python, SQL, clustering, PCA, construcción de indicadores— con técnicas de análisis espacial como LISA, análisis multicriterio y análisis de redes, respaldado por una formación en Urbanismo y Ciencias de la Información Geoespacial que me permite leer el territorio detrás de los datos.',
-  //   'He desarrollado pipelines de procesamiento para dashboards web y automatizado flujos cartográficos que sustituyen procesos manuales, resolviendo cuellos de botella técnicos en proyectos para gobierno, academia y organismos internacionales (UNODC, SEDATU/BID, UNAM). Sintetizo grandes volúmenes de información heterogénea en productos claros y accionables para quien toma decisiones.',
-  // ],
+  semblanza: [
+    'Especialista geoespacial con más de 10 años de experiencia transformando datos territoriales en insumos para la toma de decisiones, en proyectos de escala municipal, metropolitana, estatal y regional.',
+  //  'Integro la ciencia de datos —Python, SQL, clustering, PCA, construcción de indicadores— con técnicas de análisis espacial como LISA, análisis multicriterio y análisis de redes, respaldado por una formación en Urbanismo y Ciencias de la Información Geoespacial que me permite leer el territorio detrás de los datos.',
+  //  'He desarrollado pipelines de procesamiento para dashboards web y automatizado flujos cartográficos que sustituyen procesos manuales, resolviendo cuellos de botella técnicos en proyectos para gobierno, academia y organismos internacionales (UNODC, SEDATU/BID, UNAM). Sintetizo grandes volúmenes de información heterogénea en productos claros y accionables para quien toma decisiones.',
+  ],
 
   // Cada elemento es una fila: área en negritas y su detalle.
   habilidades: [
