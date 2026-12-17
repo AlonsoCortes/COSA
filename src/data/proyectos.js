@@ -4,19 +4,19 @@
 // - tipo: 'mapa' o 'visualización' (se muestra como etiqueta y sirve para filtrar).
 export const proyectos = [
   {
-    titulo: 'Proyecto de ejemplo: mapa',
-    descripcion: 'Descripción breve de qué muestra el mapa y con qué datos.',
-    tipo: 'mapa',
-    imagen: '',
-    url: '#',
-    herramientas: ['MapLibre', 'QGIS'],
+    titulo: 'Asignación de rutas',
+    descripcion: 'Asignación de rutas a partir de encuesta de movilidad simulada',
+    tipo: 'metodología',
+    imagen: 'img/asignacionRutas.jpg',
+    url: 'https://alonsocortes.github.io/asignacionRutas/',
+    herramientas: ['Python','MapLibre', 'QGIS', 'OSM'],
   },
   {
-    titulo: 'Proyecto de ejemplo: visualización',
-    descripcion: 'Descripción breve de la visualización y la pregunta que responde.',
-    tipo: 'visualización',
-    imagen: '',
-    url: '#',
-    herramientas: ['D3', 'Python'],
+    // titulo: 'Proyecto de ejemplo: visualización',
+    // descripcion: 'Descripción breve de la visualización y la pregunta que responde.',
+    // tipo: 'visualización',
+    // imagen: '',
+    // url: '#',
+    // herramientas: ['D3', 'Python'],
   },
 ]

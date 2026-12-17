@@ -1,7 +1,7 @@
 // Edita aquí tu semblanza.
 export const perfil = {
-  nombre: 'Alonso Cortés',
-  rol: 'Visualización de datos y cartografía',
+  nombre: 'Alonso Azaid Cortés Solís',
+  rol: 'Análisis de datos y cartografía',
   // Opcional: pon tu foto en public/img/ y escribe 'img/foto.jpg'. Déjalo vacío para no mostrarla.
   foto: '',
 
