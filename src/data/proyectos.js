@@ -14,7 +14,7 @@ export const proyectos = [
   {
     titulo: 'Áreas de servicio potencial',
     descripcion: 'Análisis multicriterio para determinar áreas de servicio potencial para la dotación de infraestructura cicilista en la ciudad de Oaxaca',
-    tipo: 'Metodología',
+    tipo: 'metodología',
     imagen: 'img/oaxaca.jpg',
     url: 'https://alonsocortes.github.io/areasServicioPotencialOaxaca/',
     herramientas: ['Python', 'MapLibre', 'Qgis', 'INEGI'],
