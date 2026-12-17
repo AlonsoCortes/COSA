@@ -5,38 +5,39 @@ import { proyectos } from './data/proyectos.js'
 // Las rutas de public/ deben llevar el "base" de Vite delante.
 const ruta = (p) => (p ? import.meta.env.BASE_URL + p : '')
 
-function Semblanza() {
+function Lateral() {
   return (
-    <header className="semblanza">
+    <aside className="lateral">
       {perfil.foto && <img className="foto" src={ruta(perfil.foto)} alt={perfil.nombre} />}
-      <div>
-        <h1>{perfil.nombre}</h1>
-        <p className="rol">{perfil.rol}</p>
-        {perfil.semblanza.map((parrafo, i) => (
-          <p key={i}>{parrafo}</p>
+      <h1>{perfil.nombre}</h1>
+      <p className="rol">{perfil.rol}</p>
+
+      {perfil.semblanza.map((parrafo, i) => (
+        <p key={i} className="semblanza">{parrafo}</p>
+      ))}
+
+      {perfil.habilidades?.length > 0 && (
+        <>
+          <h2 className="subtitulo">Habilidades</h2>
+          <div className="habilidades">
+            {perfil.habilidades.map((h) => (
+              <details key={h.area}>
+                <summary>{h.area}</summary>
+                <p>{h.detalle}</p>
+              </details>
+            ))}
+          </div>
+        </>
+      )}
+
+      <nav className="enlaces">
+        {perfil.enlaces.map((e) => (
+          <a key={e.url} href={e.url} target="_blank" rel="noreferrer">
+            {e.texto}
+          </a>
         ))}
-        {perfil.habilidades?.length > 0 && (
-          <>
-            <h2 className="subtitulo">Habilidades</h2>
-            <dl className="habilidades">
-              {perfil.habilidades.map((h) => (
-                <div key={h.area}>
-                  <dt>{h.area}</dt>
-                  <dd>{h.detalle}</dd>
-                </div>
-              ))}
-            </dl>
-          </>
-        )}
-        <nav className="enlaces">
-          {perfil.enlaces.map((e) => (
-            <a key={e.url} href={e.url} target="_blank" rel="noreferrer">
-              {e.texto}
-            </a>
-          ))}
-        </nav>
-      </div>
-    </header>
+      </nav>
+    </aside>
   )
 }
 
@@ -63,10 +64,10 @@ export default function App() {
   const visibles = filtro === 'todos' ? proyectos : proyectos.filter((p) => p.tipo === filtro)
 
   return (
-    <main>
-      <Semblanza />
+    <div className="layout">
+      <Lateral />
 
-      <section>
+      <main>
         <div className="encabezado-proyectos">
           <h2>Proyectos</h2>
           {tipos.length > 2 && (
@@ -84,9 +85,9 @@ export default function App() {
             <Tarjeta key={p.titulo} proyecto={p} />
           ))}
         </div>
-      </section>
 
-      <footer>© {new Date().getFullYear()} {perfil.nombre}</footer>
-    </main>
+        <footer>© {new Date().getFullYear()} {perfil.nombre}</footer>
+      </main>
+    </div>
   )
 }

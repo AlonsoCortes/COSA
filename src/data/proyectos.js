@@ -19,4 +19,12 @@ export const proyectos = [
     url: 'https://alonsocortes.github.io/CoberturaPilares/',
     herramientas: ['Python', 'MapLibre', 'QGIS', 'OSM'],
   },
+  {
+    titulo: 'Catalogo de infraestructura científica',
+    descripcion: 'Geovisor de la distritrución de infraestructura científica en México',
+    tipo: 'visualización',
+    imagen: 'img/catalogo.jpg',
+    url: 'https://alonsocortes.github.io/infraestructura-cientifica/',
+    herramientas: ['Python', 'MapLibre'],
+  }
 ]
