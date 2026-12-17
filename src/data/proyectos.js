@@ -18,7 +18,7 @@ export const proyectos = [
     imagen: 'img/oaxaca.jpg',
     url: 'https://alonsocortes.github.io/areasServicioPotencialOaxaca/',
     herramientas: ['Python', 'MapLibre', 'Qgis', 'INEGI'],
-  }
+  },
   {
     titulo: 'Cobertura territorial de PILARES',
     descripcion: 'Cobertura territorial y poblacional de los Centros PILARES en la Ciudad de México',
