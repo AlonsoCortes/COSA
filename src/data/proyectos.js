@@ -12,11 +12,11 @@ export const proyectos = [
     herramientas: ['Python','MapLibre', 'QGIS', 'OSM'],
   },
   {
-    // titulo: 'Proyecto de ejemplo: visualización',
-    // descripcion: 'Descripción breve de la visualización y la pregunta que responde.',
-    // tipo: 'visualización',
-    // imagen: '',
-    // url: '#',
-    // herramientas: ['D3', 'Python'],
+    titulo: 'Cobertura territorial de PILARES',
+    descripcion: 'Cobertura territorial y poblacional de los Centros PILARES en la Ciudad de México',
+    tipo: 'visualización',
+    imagen: 'img/pilares.jpg',
+    url: 'https://alonsocortes.github.io/CoberturaPilares/',
+    herramientas: ['Python', 'MapLibre', 'QGIS', 'OSM'],
   },
 ]
