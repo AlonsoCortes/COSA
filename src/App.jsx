@@ -36,6 +36,11 @@ function Lateral() {
             {e.texto}
           </a>
         ))}
+        {perfil.cv && (
+          <a href={ruta(perfil.cv)} download>
+            CV (PDF)
+          </a>
+        )}
       </nav>
     </aside>
   )

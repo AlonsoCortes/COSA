@@ -4,6 +4,8 @@ export const perfil = {
   rol: 'Análisis de datos y cartografía',
   // Opcional: pon tu foto en public/img/ y escribe 'img/foto.jpg'. Déjalo vacío para no mostrarla.
   foto: '',
+  // CV en PDF: guárdalo en public/ y escribe su nombre aquí. Déjalo vacío para ocultar el botón.
+  cv: 'cv.pdf',
 
   // Cada elemento es un párrafo.
   semblanza: [
@@ -51,6 +53,6 @@ export const perfil = {
   enlaces: [
     { texto: 'GitHub', url: 'https://github.com/AlonsoCortes' },
     // { texto: 'LinkedIn', url: 'https://www.linkedin.com/in/...' },
-    // { texto: 'Correo', url: 'mailto:...' },
+    { texto: 'Correo', url: 'mailto:alonsocortes.urba@gmail.com' },
   ],
 }
